@@ -1,0 +1,1 @@
+{"name":"careatlas-international-v2","version":"2.0.0","private":true,"type":"module","scripts":{"start":"node scripts/serve.mjs","test":"node --test scripts/model.test.mjs","test:e2e":"node scripts/e2e.mjs"},"engines":{"node":">=20"},"devDependencies":{"playwright-core":"1.65.1"}}
